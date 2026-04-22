@@ -1,0 +1,6 @@
+[config]
+default_scope = "user"
+
+[targets]
+claude = "~/.claude/skills"
+codex = "~/.agents/skills"
