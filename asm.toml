@@ -4,3 +4,6 @@ default_scope = "user"
 [targets]
 claude = "~/.claude/skills"
 codex = "~/.agents/skills"
+
+[vendor.qt-development-skills]
+url = "https://github.com/TheQtCompanyRnD/agent-skills.git"
