@@ -1,3 +1,6 @@
 [submodule "vendor/qt-development-skills"]
 	path = vendor/qt-development-skills
 	url = https://github.com/TheQtCompanyRnD/agent-skills.git
+[submodule "vendor/mattpocock/skills"]
+	path = vendor/mattpocock/skills
+	url = https://github.com/mattpocock/skills.git
